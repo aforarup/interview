@@ -227,3 +227,4 @@ Please support the authors by buying the books.
 * [InterviewThis](https://github.com/ChiperSoft/InterviewThis)
 * [job_interview](https://github.com/ruby-jokes/job_interview)
 * [what-happens-when](https://github.com/alex/what-happens-when)
+* [hilinkjob/2026-Tech-Interview-Questions](https://github.com/hilinkjob/2026-Tech-Interview-Questions) **(NEW)**
