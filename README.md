@@ -131,6 +131,7 @@ Please support the authors by buying the books.
 * [What graph topics should I study in order to be adequately prepared for a Google Software Engineer interview?](https://www.quora.com/Google-Interview-Questions/What-graph-topics-should-I-study-in-order-to-be-adequately-prepared-for-a-Google-Software-Engineer-interview)
 * [InterviewLegend](https://interviewlegend.com) - company-specific coding, system design, and behavioral interview guides built from first-hand reports
 * [STAR Answer Checker](https://roundrehearsal.com/tools/star-answer-checker?utm_source=github-aforarup-interview&utm_medium=listing&utm_campaign=free-tools-oct) - free browser tool that checks a behavioral interview answer for Situation, Task, Action and Result, spoken length, and filler words
+* [Tarmac](https://gettarmac.com) - paste a job ad and practise questions on the technologies it asks for; free with monthly limits, paid plans remove them
 
 
 ## Language-specific
